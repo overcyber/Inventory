@@ -59,6 +59,7 @@ services:
       retries: 12
       start_period: 20s
     volumes:
+      - .:/app  # codigo do working tree (git pull + restart = deploy)
       - ./logs:/app/logs
       - ./data:/app/data
       - ./ssl:/app/ssl:ro
@@ -85,6 +86,7 @@ services:
     mem_limit: 384m
     cpus: 1.0
     volumes:
+      - .:/app  # codigo do working tree (git pull + restart = deploy)
       - ./logs:/app/logs
       - ./data:/app/data
       - ./ssl:/app/ssl:ro
@@ -111,6 +113,7 @@ services:
     mem_limit: 512m
     cpus: 1.0
     volumes:
+      - .:/app  # codigo do working tree (git pull + restart = deploy)
       - ./logs:/app/logs
       - ./data:/app/data
       - ./ssl:/app/ssl:ro
@@ -147,6 +150,7 @@ services:
     mem_limit: 512m
     cpus: 1.0
     volumes:
+      - .:/app  # codigo do working tree (git pull + restart = deploy)
       - ./logs:/app/logs
       - ./data:/app/data
 
